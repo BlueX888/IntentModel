@@ -1,0 +1,22 @@
+# Qwen Intent Classification Training Dependencies
+
+# PyTorch - Deep Learning Framework
+torch>=2.0.0
+
+# Hugging Face Transformers - Model Loading and Training
+transformers>=4.40.0
+
+# Datasets - Data Loading
+datasets>=2.18.0
+
+# Accelerate - Training Acceleration
+accelerate>=0.28.0
+
+# Scikit-learn - Evaluation Metrics
+scikit-learn>=1.4.0
+
+# TensorBoard - Training Visualization
+tensorboard>=2.16.0
+
+# TQDM - Progress Bar
+tqdm>=4.66.0
