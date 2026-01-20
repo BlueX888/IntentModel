@@ -8,3 +8,22 @@ __pycache__/
 .venv/
 venv/
 output/
+
+# 大模型文件
+model/*.safetensors
+model/*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+Thumbs.db
